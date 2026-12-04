@@ -37,24 +37,39 @@
     }
 
     main {
-      width: min(100% - 3rem, 38rem);
+      width: min(100% - 3rem, 51rem);
       margin-inline: auto;
       padding-block: clamp(2.5rem, 10vh, 6rem) 3rem;
     }
 
     .portrait {
       display: block;
-      width: clamp(5.5rem, 22vw, 7rem);
+      width: min(7rem, 100%);
       height: auto;
       border: 1px solid var(--rule);
     }
 
     h1 {
-      margin: 1.25rem 0 1.4rem;
+      margin: 0 0 1.25rem;
       font-size: clamp(2rem, 7vw, 3rem);
       font-weight: 400;
       letter-spacing: -.035em;
       line-height: 1.08;
+    }
+
+    @media (min-width: 42rem) {
+      main {
+        display: grid;
+        grid-template-columns: clamp(8rem, 19vw, 10.5rem) minmax(0, 1fr);
+        gap: clamp(1.75rem, 5vw, 3rem);
+        align-items: start;
+      }
+
+      .portrait { width: 100%; }
+    }
+
+    @media (max-width: 41.999rem) {
+      .portrait { margin-bottom: 1.25rem; }
     }
 
     p { margin: 0 0 1rem; }
@@ -121,21 +136,21 @@
 </head>
 <body>
   <main>
-    <header>
-      <img class="portrait" src="img/andrei.jpg" width="3777" height="3777" alt="Portrait of Andrei C. Coman">
+    <img class="portrait" src="img/andrei.jpg" width="3777" height="3777" alt="Portrait of Andrei C. Coman">
+    <div>
       <h1>Andrei C. Coman</h1>
-    </header>
 
-    <p>I’m an Applied Scientist at Thomson Reuters Labs, where I work on evaluating large language models (LLMs) and AI agents.</p>
-    <p>I completed my PhD at EPFL and Idiap, focusing on transformer-based text-graph encoders and retrieval-augmented generation (RAG).</p>
-    <p>Previously, I worked on multi-agent systems at HES-SO Valais-Wallis and on contextual reward models for RAG at Amazon AGI.</p>
+      <p>I’m an Applied Scientist at Thomson Reuters Labs, where I work on evaluating large language models (LLMs) and AI agents.</p>
+      <p>I completed my PhD at EPFL and Idiap, focusing on transformer-based text-graph encoders and retrieval-augmented generation (RAG).</p>
+      <p>Previously, I worked on multi-agent systems at HES-SO Valais-Wallis and on contextual reward models for RAG at Amazon AGI.</p>
 
-    <nav aria-label="Profiles">
-      <ul>
-        <li><a href="https://www.linkedin.com/in/andrei-c%C4%83t%C4%83lin-coman/">LinkedIn</a></li>
-        <li><a href="https://scholar.google.com/citations?user=LZLaA4cAAAAJ">Google Scholar</a></li>
-      </ul>
-    </nav>
+      <nav aria-label="Profiles">
+        <ul>
+          <li><a href="https://www.linkedin.com/in/andrei-c%C4%83t%C4%83lin-coman/">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=LZLaA4cAAAAJ">Google Scholar</a></li>
+        </ul>
+      </nav>
+    </div>
   </main>
 </body>
 </html>
