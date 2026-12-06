@@ -1,0 +1,274 @@
+{
+  "name": "Andrei C. Coman",
+  "headline": "Applied Scientist | LLM Evaluation and AI Agents",
+  "location": "Lucerne, Switzerland",
+  "profiles": [
+    [
+      "Website",
+      "https://andreiccoman.github.io/"
+    ],
+    [
+      "LinkedIn",
+      "https://www.linkedin.com/in/andrei-c%C4%83t%C4%83lin-coman/"
+    ],
+    [
+      "Google Scholar",
+      "https://scholar.google.com/citations?user=LZLaA4cAAAAJ"
+    ]
+  ],
+  "experience": [
+    {
+      "title": "Applied Scientist",
+      "org": "Thomson Reuters Labs",
+      "location": "Zug, Switzerland",
+      "dates": "Jun 2026–Present",
+      "bullets": [
+        "Develop LLM-as-a-judge methods to evaluate AI agents in legal workflows."
+      ]
+    },
+    {
+      "title": "Postdoctoral Researcher",
+      "org": "HES-SO Valais-Wallis, AISLab",
+      "location": "Sierre, Switzerland",
+      "dates": "Oct 2025–May 2026",
+      "bullets": [
+        "Developed neuro-symbolic multi-agent systems (MAS) for eHealth, using the model context protocol (MCP) to connect LLMs to tools that perform computations the system can check.",
+        "Led a hands-on Swiss AI Days workshop teaching SMEs how to adapt open-weight LLMs to their needs using supervised fine-tuning (SFT), then evaluate and deploy them in-house.",
+        "Co-wrote a proposal that secured compute credits from the Swiss National Supercomputing Centre (CSCS) for AISLab’s research."
+      ],
+      "links": [
+        [
+          "Swiss AI Days Workshop",
+          "https://alire-hes-so.github.io/llm-sft-workshop/"
+        ]
+      ]
+    },
+    {
+      "title": "Applied Scientist Intern",
+      "org": "Amazon AGI",
+      "location": "Barcelona, Spain",
+      "dates": "Nov 2024–May 2025",
+      "bullets": [
+        "Developed RAGferee, a contextual reward model for evaluating whether a retrieval-augmented generation (RAG) answer is supported by retrieved evidence or should say it doesn’t know. Built a preference dataset to train the model, which outperformed larger general-purpose reward models on a contextual evaluation benchmark using far fewer examples."
+      ],
+      "links": [
+        [
+          "RAGferee: Building Contextual Reward Models for Retrieval-Augmented Generation",
+          "https://aclanthology.org/2025.emnlp-main.414/"
+        ]
+      ]
+    },
+    {
+      "title": "Applied Scientist Intern",
+      "org": "Amazon Alexa AI",
+      "location": "Berlin, Germany",
+      "dates": "Jun 2022–Dec 2022",
+      "bullets": [
+        "Cut LLM answer-generation latency by 60% while improving answer quality in conversational RAG by developing a lightweight transformer-based reranker and fine-tuning the LLM to answer from fewer, more relevant passages."
+      ],
+      "links": [
+        [
+          "Strong and Efficient Baselines for Open Domain Conversational Question Answering",
+          "https://aclanthology.org/2023.findings-emnlp.417/"
+        ]
+      ]
+    }
+  ],
+  "earlier": [
+    {
+      "title": "Research Assistant (SiS Lab)",
+      "org": "Università di Trento",
+      "location": "Trento, Italy",
+      "dates": "May 2020–Sep 2020",
+      "bullets": [
+        "Developed a signal processing module for a personal healthcare agent, turning raw wearable data into summaries of heart rate, skin conductance, and physical activity. The module handled gaps and noise in real-world recordings so the agent could identify changes in a user’s daily patterns."
+      ]
+    },
+    {
+      "title": "Master’s Thesis (SiS Lab)",
+      "org": "Università di Trento",
+      "location": "Trento, Italy",
+      "dates": "Sep 2019–Mar 2020",
+      "bullets": [
+        "Developed finite-state approximations of a GRU-based language model for automatic speech recognition (ASR). Compared how well clustering and back-off approaches predicted words, with the goal of reducing speech decoding latency."
+      ]
+    },
+    {
+      "title": "Special Research Student (AHC Lab)",
+      "org": "Nara Institute of Science and Technology",
+      "location": "Nara, Japan",
+      "dates": "Dec 2018–Feb 2019",
+      "bullets": [
+        "Developed a spoken dialogue model that tracks what the user wants from partial speech-recognition transcripts and predicts whether the assistant should respond or keep listening."
+      ],
+      "links": [
+        [
+          "An Incremental Turn-Taking Model for Task-Oriented Dialog Systems",
+          "https://www.isca-archive.org/interspeech_2019/coman19_interspeech.html"
+        ]
+      ]
+    },
+    {
+      "title": "Part-Time Technologist (eHealth Lab)",
+      "org": "Fondazione Bruno Kessler (FBK)",
+      "location": "Trento, Italy",
+      "dates": "Aug 2018–Nov 2018",
+      "bullets": [
+        "Developed intent detection and slot filling for TreC-Virtual Coach, a health chatbot designed to help users complete complex cognitive behavioural therapy (CBT) forms through conversation."
+      ]
+    },
+    {
+      "title": "Bachelor’s Thesis (Future Media Lab)",
+      "org": "Fondazione Bruno Kessler (FBK)",
+      "location": "Trento, Italy",
+      "dates": "Jun 2017–Sep 2017",
+      "bullets": [
+        "Built a machine learning recommender system that learned from an account manager’s past choices to identify potential followers on Twitter. Compared supervised and unsupervised approaches on historical data and measured follow-back rates on a live account."
+      ]
+    },
+    {
+      "title": "Internship (Future Media Lab): Automated Testing using Behaviour Driven Testing",
+      "org": "Fondazione Bruno Kessler (FBK)",
+      "location": "Trento, Italy",
+      "dates": "Mar 2017–Jun 2017",
+      "bullets": [
+        "Wrote automated unit and browser tests in Java for an open-source machine translation evaluation platform. Used behaviour-driven testing with Selenium, Serenity, and JUnit to support continuous integration and deployment (CI/CD)."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "Doctor of Philosophy (PhD), Electrical Engineering",
+      "org": "EPFL",
+      "location": "",
+      "dates": "2020–2025",
+      "bullets": [],
+      "links": [
+        [
+          "Text-Graph Encoders and Retrieval-Augmented Generation",
+          "https://andreiccoman.github.io/theses/phd.pdf"
+        ],
+        [
+          "Defence Video",
+          "https://www.youtube.com/watch?v=f3RX_DJRGTI"
+        ]
+      ]
+    },
+    {
+      "title": "Master of Science (MSc), Computer Science",
+      "org": "Università di Trento",
+      "location": "",
+      "dates": "2017–2019",
+      "bullets": [
+        "Grade: 110 / 110 (cum laude)"
+      ],
+      "links": [
+        [
+          "Language Modeling: Continuous Space Representation for Finite State Models",
+          "https://andreiccoman.github.io/theses/msc.pdf"
+        ]
+      ]
+    },
+    {
+      "title": "Bachelor of Science (BSc), Computer Science",
+      "org": "Università di Trento",
+      "location": "",
+      "dates": "2014–2017",
+      "bullets": [
+        "Grade: 100 / 110"
+      ],
+      "links": [
+        [
+          "Recommending Followers to Improve Reputation on Social Media",
+          "https://andreiccoman.github.io/theses/bsc.pdf"
+        ]
+      ]
+    }
+  ],
+  "service": [
+    [
+      "Peer Reviewer",
+      "ACL Rolling Review (natural language processing)."
+    ]
+  ],
+  "skills": [
+    [
+      "LLM evaluation",
+      "LLM-as-a-judge, contextual reward modelling, preference data, RAG evaluation"
+    ],
+    [
+      "AI agents",
+      "Multi-agent systems (MAS), orchestration, model context protocol (MCP), Agent2Agent (A2A)"
+    ],
+    [
+      "Model training",
+      "Machine learning, deep learning, transformers, recurrent neural networks (RNNs), supervised fine-tuning (SFT), parameter-efficient fine-tuning (PEFT), group relative policy optimization (GRPO)"
+    ],
+    [
+      "Retrieval and NLP",
+      "Retrieval-augmented generation (RAG), reranking, question answering"
+    ],
+    [
+      "Graph learning",
+      "Text-graph encoders, knowledge graphs, relation extraction, link prediction"
+    ],
+    [
+      "ML engineering",
+      "Inference optimisation and serving (vLLM, llama.cpp), production deployment, AWS, data engineering, continuous integration and continuous deployment (CI/CD)"
+    ],
+    [
+      "Research stack",
+      "Python, PyTorch, PyTorch Lightning, Hugging Face Transformers, scikit-learn, pandas"
+    ]
+  ],
+  "languages": "Italian and Romanian (native/bilingual), English (full professional), French (working proficiency), German (beginner).",
+  "authorisation": "Italian passport (EU) | Swiss B permit (EU/EFTA)",
+  "bio": [
+    "I’m an Applied Scientist at Thomson Reuters Labs, where I develop methods to evaluate large language models (LLMs) and AI agents in legal workflows.",
+    "I completed my PhD at EPFL and Idiap, where I developed transformer-based text-graph encoders and worked on retrieval-augmented generation (RAG). At Amazon AGI, I built a reward model to help teams tell when a RAG answer is backed by evidence and when the model should say it doesn’t know. I also developed neuro-symbolic multi-agent systems at HES-SO Valais-Wallis."
+  ],
+  "teaching": [
+    {
+      "title": "Teaching Assistant",
+      "org": "EPFL",
+      "dates": "Mar 2022–Dec 2023",
+      "location": "",
+      "bullets": [
+        "Deep Learning for Natural Language Processing (EE-608), Sep–Dec 2023: Led lab sessions, designed and graded assignments, and held office hours.",
+        "Deep Learning (EE-559), Mar–Jun 2022: Helped students work through course exercises and graded assignments."
+      ]
+    },
+    {
+      "title": "Teaching Assistant",
+      "org": "UniDistance Suisse",
+      "dates": "Jan 2021–Dec 2023",
+      "location": "",
+      "bullets": [
+        "Led hands-on labs for the Natural Language Processing (NLP) course in the Master’s in Artificial Intelligence, guiding students through practical applications and supporting them with assignments."
+      ]
+    }
+  ],
+  "continued": [
+    {
+      "title": "Research Assistant",
+      "org": "Idiap Research Institute",
+      "location": "Martigny, Switzerland",
+      "dates": "Oct 2020–Sep 2025",
+      "bullets": [
+        "My PhD at EPFL and Idiap focused on how AI systems can piece together scattered information from text and knowledge graphs to give answers backed by evidence.",
+        "I developed transformer-based text-graph encoders for document-level relation extraction and knowledge graph link prediction. Encoding graph relationships directly in self-attention let the knowledge graph model use a smaller text encoder, considerably cutting training time with little to no loss in accuracy.",
+        "During my Amazon internships, which formed part of my PhD, I worked on retrieval-augmented generation (RAG). I improved answer quality and reduced generation latency by giving the language model fewer, more relevant passages, and developed a contextual reward model to judge whether answers were supported by the retrieved evidence."
+      ],
+      "links": [
+        [
+          "Fast-and-Frugal Text-Graph Transformers are Effective Link Predictors",
+          "https://aclanthology.org/2025.findings-acl.615/"
+        ],
+        [
+          "GADePo: Graph-Assisted Declarative Pooling Transformers for Document-Level Relation Extraction",
+          "https://aclanthology.org/2024.knowledgenlp-1.1/"
+        ]
+      ]
+    }
+  ]
+}
