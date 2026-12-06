@@ -117,7 +117,7 @@ css = """
 :root { color-scheme:light dark; --bg:#fff; --ink:#252423; --muted:#56534e; --accent:#333331; --link:#344f70; --rule:#a39d94; }
 @media(prefers-color-scheme:dark){:root{--bg:#22211f;--ink:#f5f2ed;--muted:#cbc5bc;--accent:#f2eee8;--link:#c3d5ed;--rule:#827c73;}}
 *,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 var(--cv-sans, system-ui, sans-serif)}
 main{width:min(46rem,calc(100% - 2.5rem));margin:auto;padding:2.25rem 0 4rem}
 h1,h2{letter-spacing:-.022em}h1{font-size:clamp(2.2rem,7vw,3.4rem);line-height:1.1;margin:.8rem 0 .5rem}
 h2{font-size:1.55rem;color:var(--accent);line-height:1.18;border-bottom:1px solid var(--rule);padding-bottom:.35rem;margin:1.75rem 0 .65rem}
@@ -139,6 +139,7 @@ page = f"""<!doctype html>
 <title>CV | {escape(d["name"])}</title>
 <meta name="description" content="{escape(" ".join(d["bio"]),quote=True)}">
 <link rel="canonical" href="https://andreiccoman.github.io/cv/">
+<link rel="stylesheet" href="../fonts/latin-modern.css">
 <style>{css}</style>
 </head><body><main>
 <header><a href="../">← Home</a><div class="intro"><div><h1>{escape(d["name"])}</h1>

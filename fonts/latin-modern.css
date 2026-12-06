@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "Latin Modern Sans";
+  src: url("lmsans10-regular.otf") format("opentype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Latin Modern Sans";
+  src: url("lmsans10-bold.otf") format("opentype");
+  font-weight: 700;
+  font-display: swap;
+}
+:root {
+  --cv-sans: "Latin Modern Sans", system-ui, sans-serif;
+}
