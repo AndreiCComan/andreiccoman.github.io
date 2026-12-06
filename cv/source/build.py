@@ -84,8 +84,9 @@ tex = r"""% Generated from cv.json. Run python3 build.py --pdf to regenerate.
 \newcommand{\CVdetail}[1]{\par\addvspace{2pt}#1\par}
 \newcommand{\CVlinks}[1]{\par\addvspace{2pt}{\small #1\par}}
 \newcommand{\CVline}[2]{\par\addvspace{3pt}\textbf{#1:} #2\par}
-\newcommand{\CVskill}[2]{\par\addvspace{3pt}\begingroup
-  \noindent\textbf{#1:} #2\par\endgroup}
+\newcommand{\CVskill}[2]{\par\addvspace{3pt}\noindent
+  \begin{minipage}[t]{37mm}\raggedright\textbf{#1}\end{minipage}%
+  \begin{minipage}[t]{\dimexpr\linewidth-37mm\relax}\raggedright #2\end{minipage}\par}
 \begin{document}
 \color{ink}
 
@@ -107,7 +108,7 @@ tex += r"{\Large\bfseries " + tx(d["name"]) + r"\par}" + "\n"
 tex += tsection("Education", map(tentry,d["education"]))
 tex += tsection("Teaching", map(tentry,d["teaching"]))
 tex += tsection("Research Service", tlines(d["service"]))
-tex += tsection("Technical Skills", ["{"+r"\raggedright" + "\n" + "\n".join(r"\CVskill{" + tx(label) + "}{" + tx(value).replace("Agent2Agent (A2A)", "Agent2Agent~(A2A)").replace("group relative policy optimization (GRPO)", "group~relative~policy~optimization~(GRPO)") + "}" for label,value in d["skills"]) + "\n}"])
+tex += tsection("Technical Skills", ["{"+r"\small\raggedright" + "\n" + "\n".join(r"\CVskill{" + tx(label) + "}{" + tx(value).replace("Agent2Agent (A2A)", "Agent2Agent~(A2A)") + "}" for label,value in d["skills"]) + "\n}"])
 tex += tsection("Languages", [tx(d["languages"]) + r"\par"])
 tex += r"\end{document}" + "\n"
 (src / "andrei-c-coman-cv.tex").write_text(tex, encoding="utf-8")
