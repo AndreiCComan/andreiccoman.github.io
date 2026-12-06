@@ -29,8 +29,9 @@
 \newcommand{\CVdetail}[1]{\par\addvspace{2pt}#1\par}
 \newcommand{\CVlinks}[1]{\par\addvspace{2pt}{\small #1\par}}
 \newcommand{\CVline}[2]{\par\addvspace{3pt}\textbf{#1:} #2\par}
-\newcommand{\CVskill}[2]{\par\addvspace{3pt}\begingroup
-  \noindent\textbf{#1:} #2\par\endgroup}
+\newcommand{\CVskill}[2]{\par\addvspace{3pt}\noindent
+  \begin{minipage}[t]{37mm}\raggedright\textbf{#1}\end{minipage}%
+  \begin{minipage}[t]{\dimexpr\linewidth-37mm\relax}\raggedright #2\end{minipage}\par}
 \begin{document}
 \color{ink}
 
@@ -100,10 +101,10 @@ I completed my PhD at EPFL and Idiap, where I developed transformer-based text-g
 \section*{Research Service}
 \CVline{Peer Reviewer}{ACL Rolling Review (natural language processing).}
 \section*{Technical Skills}
-{\raggedright
+{\small\raggedright
 \CVskill{LLM evaluation}{LLM-as-a-judge, contextual reward modelling, preference data, RAG evaluation}
 \CVskill{AI agents}{Multi-agent systems (MAS), orchestration, model context protocol (MCP), Agent2Agent~(A2A)}
-\CVskill{Model training}{Machine learning, deep learning, transformers, recurrent neural networks (RNNs), supervised fine-tuning (SFT), parameter-efficient fine-tuning (PEFT), group~relative~policy~optimization~(GRPO)}
+\CVskill{Model training}{Machine learning, deep learning, transformers, recurrent neural networks (RNNs), supervised fine-tuning (SFT), parameter-efficient fine-tuning (PEFT), group relative policy optimization (GRPO)}
 \CVskill{Retrieval and NLP}{Retrieval-augmented generation (RAG), reranking, question answering}
 \CVskill{Graph learning}{Text-graph encoders, knowledge graphs, relation extraction, link prediction}
 \CVskill{ML engineering}{Inference optimisation and serving (vLLM, llama.cpp), production deployment, AWS, data engineering, continuous integration and continuous deployment (CI/CD)}
