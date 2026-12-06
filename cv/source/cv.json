@@ -225,7 +225,8 @@
   "authorisation": "Italian passport (EU) | Swiss B permit (EU/EFTA)",
   "bio": [
     "I’m an Applied Scientist at Thomson Reuters Labs, where I develop methods to evaluate large language models (LLMs) and AI agents in legal workflows.",
-    "I completed my PhD at EPFL and Idiap, where I developed transformer-based text-graph encoders and worked on retrieval-augmented generation (RAG). At Amazon AGI, I built a reward model to help teams tell when a RAG answer is backed by evidence and when the model should say it doesn’t know. I also developed neuro-symbolic multi-agent systems at HES-SO Valais-Wallis."
+    "I completed my PhD at EPFL and Idiap, where I developed transformer-based text-graph encoders and worked on retrieval-augmented generation (RAG). At Amazon AGI, I built a reward model to help teams tell when a RAG answer is backed by evidence and when the model should say it doesn’t know. I also developed neuro-symbolic multi-agent systems at HES-SO Valais-Wallis.",
+    "I like anything machine-learnable."
   ],
   "teaching": [
     {
