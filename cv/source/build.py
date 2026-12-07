@@ -139,7 +139,7 @@ page = f"""<!doctype html>
 <title>CV | {escape(d["name"])}</title>
 <meta name="description" content="{escape(" ".join(d["bio"]),quote=True)}">
 <link rel="canonical" href="https://andreiccoman.github.io/cv/">
-<link rel="stylesheet" href="../fonts/latin-modern.css">
+<link rel="stylesheet" href="../fonts/latin-modern.css?v=2">
 <style>{css}</style>
 </head><body><main>
 <header><a href="../">← Home</a><div class="intro"><div><h1>{escape(d["name"])}</h1>
